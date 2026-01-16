@@ -1,0 +1,31 @@
+.navbar{
+    background-color: black;
+    padding: 15px;
+    align-items: center;
+    position: relative;
+    display: flex;
+    color: white;
+}
+.nav-links{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 15px;
+}
+
+.content{
+    text-align: center;
+    color: white;
+    margin-top: 150px;
+}
+body{
+    background: url("https://www.primalstrength.com/cdn/shop/files/gymdesign_render_Two_collumn_grid_cb1b5850-fa8e-4a7b-a2b3-190c2e45facd.jpg?v=1680719688&width=1500")no-repeat center center/cover;
+    margin: 0;
+    min-height: 150px;
+}
